@@ -29,6 +29,14 @@ Run the script using:
 ```bash
 ./hello.sh Midhun
 ```
+
+## Expected Output
+
+Example:
+
+```text
+Hello Midhun, right now the time is 2026-12-18 09:22:00 IST based on Asia/Kolkata
+```
 ## 2. Python Script
 
 ### File
@@ -49,10 +57,7 @@ python3 hello.py Midhun
 Example:
 
 ```text
-Hello Midhun, right now the time is 2026-12-18 09:22:00 IST based on Asia/Kolkata
+Hello Midhun, right now the time is 2026-12-18 09:22:00 IST
 ```
 
 The actual date and time will change depending on when the program is executed.
-## Author
-
-Student
